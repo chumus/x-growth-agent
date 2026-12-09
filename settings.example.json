@@ -1,0 +1,7 @@
+{
+  "client_id": "",
+  "client_secret": "",
+  "bearer": "",
+  "expected_user_id": "",
+  "redirect_uri": "http://127.0.0.1:8877/callback"
+}
